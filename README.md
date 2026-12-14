@@ -18,10 +18,3 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
   <img alt="AI platform: architecture of internal AI developer platforms: agent harnesses across Claude Code, Codex and Cursor, MCP servers and routing, shared skills and context, hooks, permissions and governed sessions, run tracking with audit trails, and the CLI that ties it together. Frontend: production web apps and data-heavy dashboards in TypeScript, React, Next.js and Vite, with Tailwind, component systems, charting, and end-to-end testing in Playwright. Backend: services and APIs in TypeScript (Node, Express, NestJS, Bun/Hono), Python (FastAPI) and Rust: REST APIs, auth, background jobs, and Postgres / Supabase data layers. Data warehouses and pipelines: Snowflake and Postgres warehouses modeled with dbt and SQL, ingestion orchestrated on AWS Step Functions and ECS, backfills, data quality checks, and the analytics layers that APIs and dashboards read from. CI/CD and infrastructure: GitHub Actions and Azure DevOps pipelines, infrastructure as code in Terraform, Docker, and cloud across AWS, Azure and Google Cloud." src="assets/skills-light.svg" width="100%">
 </picture>
-
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tusk-dark-narrow.svg">
-  <source media="(max-width: 600px)" srcset="assets/tusk-light-narrow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tusk-dark.svg">
-  <img alt="Tusk, private and pre-release: Gives AI coding agents one shared setup across Claude Code, Codex and Cursor: the same skills and rules in every tool, secrets they can use without ever seeing, a window for asking a person for input or approval, and run records that survive context compaction." src="assets/tusk-light.svg" width="100%">
-</picture>
